@@ -16,9 +16,14 @@ The landing page screenshots show the app with a sample Markdown lesson. The
 Guided Deep Dive screenshot uses illustrative questions and an answer so it can
 be captured without an AI provider account.
 
-## Moving to knowbel.ai
+## The knowbel.ai domain
 
-`CNAME` makes GitHub Pages serve the site at `knowbel.ai`. Before merging it:
+`CNAME` makes GitHub Pages serve the site at `knowbel.ai` (live since December 17, 2026).
+Until the hosted app launches, the pages say "Launching soon" instead of linking to
+`https://app.knowbel.ai/`; reverting the commit "Show the website as launching soon until
+the hosted app opens" brings the links back.
+
+How the domain was set up, should it need redoing:
 
 1. In Cloudflare DNS for `knowbel.ai`, add `A` records for the apex to GitHub Pages
    (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and a
