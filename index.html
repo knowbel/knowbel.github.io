@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Knowbel Reader | Study PDFs, EPUBs, Markdown and web pages</title>
-  <meta name="description" content="Read PDFs, EPUBs, Markdown, HTML and web pages in Knowbel Reader. Highlight passages, write in a side-by-side Notebook and ask AI questions with citations.">
+  <meta name="description" content="Read PDFs, EPUBs, Markdown, HTML and web pages in Knowbel Reader. Highlight passages, write in a side-by-side Notebook and ask AI questions with citations. Free to read; AI included with a free account or Knowbel Pro.">
   <meta name="color-scheme" content="light dark">
-  <link rel="canonical" href="https://knowbel.github.io/">
+  <link rel="canonical" href="https://knowbel.ai/">
 
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://knowbel.github.io/">
+  <meta property="og:url" content="https://knowbel.ai/">
   <meta property="og:title" content="Knowbel Reader | Read closely. Go deeper.">
   <meta property="og:description" content="A study reader for PDFs, EPUBs, Markdown, HTML and web pages, with a built-in Notebook and AI answers linked to the source.">
-  <meta property="og:image" content="https://knowbel.github.io/images/og.jpg">
+  <meta property="og:image" content="https://knowbel.ai/images/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Knowbel Reader with a Markdown document and its Notebook side by side">
@@ -30,14 +30,26 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Knowbel Reader",
-    "url": "https://knowbel.github.io/",
+    "url": "https://knowbel.ai/",
     "description": "A study reader for PDFs, EPUBs, Markdown, HTML and web pages, with highlights, a built-in Notebook and AI study tools that cite the source.",
     "applicationCategory": "EducationalApplication",
-    "operatingSystem": "macOS, Web browser",
+    "operatingSystem": "Web browser",
     "isAccessibleForFree": true,
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "image": "https://knowbel.github.io/images/og.jpg",
-    "screenshot": "https://knowbel.github.io/images/notebook.webp",
+    "offers": [
+      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "url": "https://knowbel.ai/pricing" },
+      {
+        "@type": "Offer", "name": "Knowbel Pro, monthly", "price": "10.00", "priceCurrency": "USD",
+        "url": "https://knowbel.ai/pricing", "eligibleRegion": { "@type": "Country", "name": "US" },
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "10.00", "priceCurrency": "USD", "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "MON" } }
+      },
+      {
+        "@type": "Offer", "name": "Knowbel Pro, annual", "price": "96.00", "priceCurrency": "USD",
+        "url": "https://knowbel.ai/pricing", "eligibleRegion": { "@type": "Country", "name": "US" },
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "96.00", "priceCurrency": "USD", "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "ANN" } }
+      }
+    ],
+    "image": "https://knowbel.ai/images/og.jpg",
+    "screenshot": "https://knowbel.ai/images/notebook.webp",
     "sameAs": ["https://github.com/knowbel/knowbel-reader"]
   }
   </script>
@@ -53,7 +65,8 @@
       <nav aria-label="Main">
         <a href="#formats">Formats</a>
         <a href="#study">Study tools</a>
-        <a href="#get-started">Get started</a>
+        <a href="pricing">Pricing</a>
+        <a class="nav-cta" href="https://app.knowbel.ai/">Open Knowbel</a>
       </nav>
     </div>
   </header>
@@ -65,8 +78,8 @@
         <div class="hero-copy">
           <p>Study PDFs, EPUBs, Markdown, HTML and web pages. Highlight what matters, keep notes beside the text, and ask questions whose answers cite the source.</p>
           <div class="actions">
-            <a class="button primary" href="#get-started">Get started</a>
-            <a class="button secondary" href="https://github.com/knowbel/knowbel-reader">View on GitHub</a>
+            <a class="button primary" href="https://app.knowbel.ai/">Open Knowbel</a>
+            <a class="button secondary" href="pricing">See pricing</a>
           </div>
         </div>
       </div>
@@ -155,18 +168,14 @@
       <div class="wrap start-layout">
         <div class="section-heading">
           <h2 id="start-title">Get started with Knowbel</h2>
-          <p>Run Knowbel in your browser or build the desktop app for macOS. Your library and notes are stored locally. Reading, highlighting and notebook writing work without an API key.</p>
-          <a class="button secondary" href="https://github.com/knowbel/knowbel-reader#readme">Read the setup guide</a>
+          <p>Open Knowbel in your browser and start reading. There's nothing to install and no account needed to read, highlight and write notes. Your library and notes are stored in your browser.</p>
+          <a class="button primary" href="https://app.knowbel.ai/">Open Knowbel</a>
         </div>
         <div class="setup">
-          <h3>Run from source</h3>
-          <p>Install <a href="https://nodejs.org/">Node.js</a> 22.18 or newer and run these commands.</p>
-          <pre><code>git clone https://github.com/knowbel/knowbel-reader.git
-cd knowbel-reader
-npm install
-npm run dev</code></pre>
-          <p>Open the local address printed in your terminal. For the desktop app, follow the <a href="https://github.com/knowbel/knowbel-reader#desktop-app">desktop setup instructions</a>.</p>
-          <p>To enable AI tools, <a href="https://github.com/knowbel/knowbel-reader#configure-api-keys">configure your own API key</a> for Meta, Anthropic, OpenAI or Google.</p>
+          <h3>AI study tools</h3>
+          <p>Sign in with Google to use Deep Dive, Ask and the Glossary. Every account gets 20 answers a month for free. In the US, try Knowbel Pro free for 7 days, then keep it for $10 a month or $96 a year. <a href="pricing">See pricing</a>.</p>
+          <p>Prefer your own API key? Add one for Anthropic, OpenAI, Google or Meta in settings after signing in.</p>
+          <p>On a Mac, you can also build the <a href="https://github.com/knowbel/knowbel-reader#desktop-app">open-source desktop app</a>, which uses your own API key.</p>
         </div>
       </div>
     </section>
@@ -178,7 +187,14 @@ npm run dev</code></pre>
         <img src="favicon.png" width="28" height="28" alt="">
         Knowbel Reader
       </a>
-      <a href="https://github.com/knowbel/knowbel-reader">GitHub repository</a>
+      <nav aria-label="Footer">
+        <a href="pricing">Pricing</a>
+        <a href="terms">Terms</a>
+        <a href="privacy">Privacy</a>
+        <a href="refunds">Refunds</a>
+        <a href="mailto:support@knowbel.ai">Support</a>
+        <a href="https://github.com/knowbel/knowbel-reader">GitHub</a>
+      </nav>
     </div>
   </footer>
 </body>

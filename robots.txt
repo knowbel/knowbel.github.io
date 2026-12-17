@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://knowbel.github.io/sitemap.xml
+Sitemap: https://knowbel.ai/sitemap.xml
