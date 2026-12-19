@@ -578,21 +578,3 @@ code {
     grid-template-columns: minmax(0, 1fr);
   }
 }
-
-/* Before launch: no link to the app yet */
-.site-header nav span.nav-cta {
-  color: var(--accent);
-  font-size: 0.9375rem;
-  font-weight: 600;
-}
-
-.launch-note {
-  margin-top: 1rem;
-  color: var(--accent);
-  font-weight: 600;
-}
-
-.button.is-soon {
-  opacity: 0.7;
-  cursor: default;
-}

@@ -18,10 +18,18 @@ be captured without an AI provider account.
 
 ## The knowbel.ai domain
 
-`CNAME` makes GitHub Pages serve the site at `knowbel.ai` (live since December 17, 2026).
-Until the hosted app launches, the pages say "Launching soon" instead of linking to
-`https://app.knowbel.ai/`; reverting the commit "Show the website as launching soon until
-the hosted app opens" brings the links back.
+From launch, `knowbel.ai` is the Knowbel app itself. These pages are served at
+`knowbel.github.io` with no custom domain, and a Cloudflare Worker in the
+`knowbel-web` repo (`infra/site-worker/`) serves them at their knowbel.ai
+addresses: the old home page at `/about`, then `/pricing`, `/terms`, `/privacy`,
+`/refunds`, and the files they use (`/style.css`, `/favicon.png`, `/images/`,
+`/robots.txt`, `/sitemap.xml`). Links between pages are absolute (`/pricing`,
+`/about#study`), and "Open Knowbel" goes to `/`. A new page or top-level file
+needs a matching route in the Worker.
+
+Before launch (December 17, 2026 until launch), GitHub Pages served the site
+at `knowbel.ai` directly through a `CNAME` file, with "Launching soon" in
+place of links to the app. The setup below is kept for reference.
 
 How the domain was set up, should it need redoing:
 
