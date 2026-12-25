@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy | Knowbel Reader</title>
-  <meta name="description" content="What Knowbel stores, what it sends to AI and other services, and how to delete your account.">
+  <meta name="description" content="How the Knowbel web app and Chrome extension save articles and notes, what they send to AI and other services, and how to delete your data.">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://knowbel.ai/privacy">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="128x128">
@@ -34,18 +34,33 @@
   <div class="doc">
     <section class="page-head">
       <h1>Privacy policy</h1>
-      <p class="updated">Last updated December 18, 2026</p>
+      <p class="updated">Last updated December 24, 2026</p>
     </section>
 
     <div class="summary">
-      <p>Your library, documents and notes stay in your browser. When you use AI, the text you ask about passes through Knowbel's server to the AI provider and isn't kept by Knowbel. If you sign in, Knowbel stores your Google name and email, your plan and a record of how much AI you've used, never what you asked. Knowbel has no ads and no tracking, and doesn't sell your information.</p>
+      <p>Knowbel stores your library and notes in your browser. The <a href="#chrome-extension">Chrome extension</a> automatically saves articles you choose to study there. When you use AI, your question and relevant content pass through Knowbel's server to the AI provider. Our server records usage but doesn't keep your questions, the content or the answers. Knowbel has no ads and doesn't sell your information.</p>
     </div>
 
     <h2>Who we are</h2>
-    <p>This policy covers Knowbel Reader ("Knowbel", "we"): the Knowbel web app at knowbel.ai and this website. For any privacy question or request, email <a href="mailto:support@knowbel.ai">support@knowbel.ai</a>.</p>
+    <p>This policy covers the Knowbel Reader web app at knowbel.ai, the Knowbel Chrome extension and this website. For any privacy question or request, email <a href="mailto:support@knowbel.ai">support@knowbel.ai</a>.</p>
 
     <h2>What stays on your device</h2>
-    <p>Your library, the documents you import, highlights, notes, saved Deep Dives and settings are stored in your browser's storage. They aren't uploaded to Knowbel and don't sync between devices. Clearing your browser's site data removes them. Signing out or deleting your Knowbel account doesn't. An API key of your own, if you use one, is kept only in the open tab's memory and is forgotten when you reload or sign out.</p>
+    <p>The web app and Chrome extension share a library in the same browser profile. Your browser stores your documents, highlights, notes, reading progress, saved conversations and settings. Knowbel doesn't sync this library between devices. If you use your own API key, the app keeps it in memory until you reload or sign out.</p>
+    <p>You can remove individual articles from your library. Clearing site data for knowbel.ai deletes the entire local library in that browser profile. Signing out, deleting your account or uninstalling the extension leaves the library in place.</p>
+
+    <h2 id="chrome-extension">Knowbel for Chrome</h2>
+    <p>When you click the Knowbel icon, use its keyboard shortcut or choose a Knowbel action from the right-click menu, Chrome gives Knowbel temporary access to the current tab.</p>
+    <ul>
+      <li><strong>Saving an article.</strong> When you start studying a page, Knowbel automatically saves its address, title, capture time and available text and images, even if you don't highlight anything. This can include content you signed in to read. If Knowbel can't copy the article, it may save just the link and your selections.</li>
+      <li><strong>Returning to a passage.</strong> Knowbel uses your selections, scroll position and nearby text to restore highlights and your place in the article. While the side panel is open, it can check the active tab's address and title against your library where Chrome allows access. Switching tabs alone doesn't save a new article.</li>
+      <li><strong>Site access.</strong> You can allow ongoing access to individual sites to reopen articles without clicking the icon again. You can revoke access in Chrome's extension settings. The extension remembers declined sites locally to avoid repeated prompts.</li>
+      <li><strong>Missing images.</strong> Knowbel can ask for permission to retrieve public images directly from the site that hosts them. That site receives your IP address and the image request. If you choose to capture a visible figure, Knowbel takes a temporary screenshot of the visible tab and crops it on your device. You preview the crop before saving it. The full screenshot is discarded.</li>
+    </ul>
+    <p>The side panel loads the Knowbel web app and uses your existing sign-in session to check your account, plan, billing status and AI usage. The <a href="#server-logs">server logs</a> described below apply to these requests.</p>
+    <p>Saving a page alone doesn't send it to an AI provider. When you use <a href="#ai-providers">AI tools</a>, Knowbel sends your question and relevant material to the provider through our server. This can include the entire article, selected passages, notes or images. <a href="#references">Glossary lookups</a> may also send a term to Wikipedia or Wiktionary.</p>
+
+    <h3 id="limited-use">Chrome Web Store Limited Use</h3>
+    <p>Knowbel's use and transfer of information received through Chrome APIs comply with the Chrome Web Store User Data Policy, including its <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>. We use this information only to provide, maintain, secure and improve Knowbel's reading and study features. We don't sell it or use it for advertising, credit decisions or lending.</p>
 
     <h2>What we store when you sign in</h2>
     <p>Knowbel uses Google sign-in. When you sign in, we store:</p>
@@ -59,20 +74,20 @@
       <li><strong>A trial record:</strong> a one-way hash of your Google account ID, so each Google account gets one free trial. It can't be turned back into your account ID or email.</li>
     </ul>
 
-    <h2>What we send to AI providers</h2>
-    <p>When you use Deep Dive, Ask, the Glossary or Ask AI in the Notebook, your browser sends your question and the content needed to answer it to Knowbel's server. That content may be a passage, the text around it, a whole document, your notes or images. The server passes it to the AI provider and streams the answer back. Knowbel doesn't store or log the content, your questions or the answers.</p>
+    <h2 id="ai-providers">What we send to AI providers</h2>
+    <p>When you use Deep Dive, Ask, the Glossary or Ask AI in the Notebook, your browser sends your question and the content needed to answer it to Knowbel's server. That content may be a passage, the text around it, a whole document, your notes or images. The server passes it to the AI provider and streams the answer back. Our server doesn't store or log the content, your questions or the answers.</p>
     <ul>
       <li>On the Free, Trial and Pro plans, the provider is <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>. Anthropic processes this content under its <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a>, which don't allow it to train its models on the content.</li>
       <li>If you use your own API key, the request goes through Knowbel's server to the provider you chose (Anthropic, OpenAI, Google or Meta), under your own agreement with that provider. Your key is sent with each request and used only for that request. Knowbel's server doesn't store or log it.</li>
     </ul>
 
-    <h2>Web pages and references</h2>
+    <h2 id="references">Web pages and references</h2>
     <ul>
-      <li>When you add a document from a URL, Knowbel's server downloads the page. On Pro, it may open the page in a browser running on our server. The website sees our server's address, not yours. We don't keep the page.</li>
+      <li>The Chrome extension copies the article from the page open in your browser. If you use <strong>Add from URL</strong> in the web app, Knowbel's server downloads the page. On Pro, it may open the page in a browser running on our server. The website sees our server's address for that request. Our server doesn't keep the page.</li>
       <li>Glossary lookups may send the word or term you're looking up, without any other text, from our server to Wikipedia and Wiktionary (the Wikimedia Foundation).</li>
     </ul>
 
-    <h2>Server logs</h2>
+    <h2 id="server-logs">Server logs</h2>
     <p>Our server logs each request: the time, the page or API path (without any query), the response status and timing, your browser type, your country, and, if you're signed in, your user ID and plan. Logs don't include IP addresses, documents, questions or answers. They're kept for 30 days.</p>
 
     <h2>Cookies</h2>
